@@ -1,0 +1,12 @@
+name: hippocampus-strategy-290b
+channels:
+  - conda-forge
+dependencies:
+  - python>=3.11
+  - numpy
+  - pandas
+  - openpyxl
+  - scikit-learn
+  - matplotlib
+  - jupyterlab
+  - ipykernel
